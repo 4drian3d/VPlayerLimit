@@ -8,7 +8,7 @@ velocity = "4.3.0"
 # Gradle Plugins
 blossom = "2.2.0"
 shadow = "8.1.1"
-runvelocity = "3.1.0"
+runvelocity = "3.2.0"
 
 # Utility Libraries
 configurate = "4.2.0"
